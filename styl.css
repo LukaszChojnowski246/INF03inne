@@ -1,0 +1,69 @@
+body{
+    display: flex;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+aside{
+    width: 20%;
+    height: 610px;
+}
+img{
+    width: 100%;
+    height: 610px;
+}
+header{
+    background-color: mediumpurple;
+    color: white;
+    width: 80%;
+    height: 50px;
+    text-align: center;
+    text-shadow: 4px color(dimgray);
+}
+nav{
+    background-color: mediumpurple;
+    color: white;
+    width: 80%;
+    height: 50px;
+    text-align: center;
+    text-shadow: 4px color(dimgray);
+    padding-top: 10px;
+
+}
+footer{
+    background-color: mediumpurple;
+    color: white;
+    width: 80%;
+    height: 50px;
+    text-align: center;
+    text-shadow: 4px color(dimgray);
+}
+
+main{
+    background-color: thistle;
+    width: 80%;
+    width: 450px;
+    overflow: auto;
+
+}
+button{
+    float: left;
+    background-color: mediumpurple;
+    color: white;
+    height: 30px;
+    border: none;
+}
+ul{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    font-size: 25px;
+    border-radius: 2px;
+    color: mediumpurple;
+    list-style-type: none;
+}
+li:hover{
+    background-color: lavender;
+}
+
